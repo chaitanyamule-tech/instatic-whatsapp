@@ -15,6 +15,11 @@ Adds a floating click-to-WhatsApp button to every published InstaStatic page in 
 ![Topics](https://img.shields.io/badge/topics-20-success)
 ![Discussions](https://img.shields.io/badge/discussions-enabled-blue)
 
+## Screenshot
+
+![Floating WhatsApp button rendered on a published InstaStatic page](docs/screenshot.png)
+
+
 ## What it does
 
 - Renders a single floating WhatsApp button on every published page
