@@ -1,0 +1,20 @@
+name: Validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check files exist
+        run: |
+          test -f README.md && echo "✓ README found"
+          test -f LICENSE && echo "✓ LICENSE found"
+          test -f CHANGELOG.md && echo "✓ CHANGELOG found"
+          test -f .gitignore && echo "✓ .gitignore found"
+          test -f plugin.json && echo "✓ plugin.json found"
+          test -f assets/social-preview.svg && echo "✓ social preview found"
+      - name: Validate plugin.json is valid JSON
+        run: python3 -c "import json; json.load(open('plugin.json'))" && echo "✓ plugin.json valid JSON"
+      - name: Sandbox-safety scan (server entrypoint)
+        run: |
+          grep -E 'node:|bun:|Bun\.|process\.env|process\.exit|require\(|eval\(|new Function\(' server/index.js && echo "✗ FORBIDDEN LITERAL FOUND" && exit 1 || echo "✓ no forbidden sandbox literals"
