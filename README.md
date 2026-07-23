@@ -141,4 +141,4 @@ MIT — see [LICENSE](./LICENSE).
 
 ## Author
 
-[Rishiidev](https://github.com/Rishiidev) — built for the [Forge](https://forge.bruuhh.com) SMB-website pipeline.
+[Rishiidev](https://github.com/Rishiidev) 
