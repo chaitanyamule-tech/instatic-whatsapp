@@ -50,6 +50,19 @@ After install, open the plugin settings and set:
 
 The plugin will refuse to activate while `phoneNumber` is empty. Set it once, save, and the button starts appearing on the next published page render.
 
+## Download
+
+| Format | Link | Use when |
+|---|---|---|
+| **Plugin (zip, ⭐ recommended)** | <https://github.com/Rishiidev/instatic-whatsapp/releases/download/v0.1.0/instatic-whatsapp-v0.1.0.zip> | Clean install. No `.git`. Upload directly to InstaStatic → **Plugins → Upload**. |
+| **Source (zip)** | <https://github.com/Rishiidev/instatic-whatsapp/archive/refs/heads/main.zip> | Inspect the code first. Contains `.git/`. |
+| **Tarball** | <https://github.com/Rishiidev/instatic-whatsapp/archive/refs/heads/main.tar.gz> | Same as above, preferred on Linux/macOS. |
+| **Specific version** | <https://github.com/Rishiidev/instatic-whatsapp/archive/refs/tags/v0.1.0.zip> | Pin to a known release. |
+| **Via CLI** | `bun instatic-plugin install rishiidev/instatic-whatsapp` | When the InstaStatic SDK CLI is available. |
+| **Latest release** | <https://github.com/Rishiidev/instatic-whatsapp/releases/latest> | Shows release notes + all downloadable assets. |
+
+> **Note:** The "Plugin (zip)" link is the install-ready artifact — already stripped of `.git/`, signed against the v0.1.0 release. The other two zips contain the full git history. Strip it with `unzip main.zip && rm -rf instatic-whatsapp-main/.git` before uploading to InstaStatic. The plugin needs only `plugin.json`, `server/index.js`, `frontend/button.js`, and `assets/`.
+
 ## Before vs After
 
 **Without this plugin:** an Indian SMB owner using InstaStatic has to manually paste a `wa.me` link into their navigation, footer, and hero block. Every new page needs a fresh paste. The number changes (it happens) and now there are three places to edit.
